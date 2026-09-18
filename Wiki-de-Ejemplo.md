@@ -1,4 +1,3 @@
-# Wiki de ejemplo 
 Esta wiki es para documentar y organizar información relacionada con el proyecto.
 ## [Ver registro](https://github.com/leoar19/hola-mundo)
 + [README](https://github.com/leoar19/hola-mundo/blob/main/README.md)
